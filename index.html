@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIEN VENIDO A TACOS "LOS TRES INGENIEROS" - Venta de Tacos los mejores de la ciudad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Los Tres Ingenieros</h1>
+            <p>LOS MEJORES TACOS</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#pedidos">Pedidos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  <!-- Sección de Inicio -->
+<section id="inicio">
+    <h2>Bienvenidos a Tacos de los Ingenieros</h2>
+    <p>Disfruta de los mejores tacos del mundo a un excelente precio.</p>
+    
+    <!-- Agregamos correctamente el video -->
+    <video controls>
+        <source src="video_tacos.mp4.mp4" type="video/mp4">
+        <!-- Texto alternativo si el video no puede cargarse -->
+        Tu navegador no soporta el formato de video.
+    </video>
+    
+    <!-- Corregimos la etiqueta de imagen -->
+    <img src="restaurante3.jpeg" alt="Restaurante Los Tres Ingenieros">
+</section>
+
+
+    <!-- Menú -->
+    <section id="menu">
+        <h2>Menú de Tacos</h2>
+        <div class="tacos">
+            <!-- Taco 1 -->
+            <div class="taco">
+                <img src="taco1.jpg" alt="Taco 1">
+                <h3>Taco al Pastor</h3>
+                <p>Ingredientes: Carne de cerdo, piña, cebolla, cilantro</p>
+                <p>Precio: $25</p>
+                <button onclick="agregarCarrito('Taco al Pastor', 25)">Agregar al carrito</button>
+            </div>
+
+            <!-- Taco 2 -->
+            <div class="taco">
+                <img src="taco2.jpg" alt="Taco 2">
+                <h3>Taco de Carne Asada</h3>
+                <p>Ingredientes: Carne asada, cebolla, cilantro</p>
+                <p>Precio: $30</p>
+                <button onclick="agregarCarrito('Taco de Carne Asada', 30)">Agregar al carrito</button>
+            </div>
+               <!-- Taco 3 -->
+               <div class="taco">
+                <img src="taco3.jpg" alt="Taco 3">
+                <h3>Taco campechano</h3>
+                <p>Ingredientes: bictec con longaniza, piña, cebolla, cilantro</p>
+                <p>Precio: $30</p>
+                <button onclick="agregarCarrito('Taco campechano', 30)">Agregar al carrito</button>
+            </div>
+               <!-- Taco 4 -->
+               <div class="taco">
+                <img src="taco4.jpg" alt="Taco 4">
+                <h3>Taco de pollo</h3>
+                <p>Ingredientes: pollo, piña, cebolla, cilantro</p>
+                <p>Precio: $35</p>
+                <button onclick="agregarCarrito('Taco de pollo', 35)">Agregar al carrito</button>
+            </div>
+               <!-- Taco 5 -->
+               <div class="taco">
+                <img src="taco5.jpg" alt="Taco 5">
+                <h3>Taco de longaniza</h3>
+                <p>Ingredientes: longaniza, papas, cebolla, cilantro</p>
+                <p>Precio: $30</p>
+                <button onclick="agregarCarrito('Taco de longaniza', 30)">Agregar al carrito</button>
+            </div>
+               <!-- Taco 6 -->
+               <div class="taco">
+                <img src="taco6.jpg" alt="Taco 6">
+                <h3>Taco de huevo</h3>
+                <p>Ingredientes: huevo, frijoles, cebolla, cilantro</p>
+                <p>Precio: $10</p>
+                <button onclick="agregarCarrito('Taco de huevo', 10)">Agregar al carrito</button>
+            </div>
+               <!-- Taco 7 -->
+               <div class="taco">
+                <img src="taco7.jpg" alt="Taco 7">
+                <h3>Taco de mayonesa</h3>
+                <p>Ingredientes: mayonesa,aguacate, cilantro</p>
+                <p>Precio: $5</p>
+                <button onclick="agregarCarrito('Taco de mayonesa', 5)">Agregar al carrito</button>
+            </div>
+               <!-- Taco 8 -->
+               <div class="taco">
+                <img src="taco8.jpg" alt="Taco 8">
+                <h3>Taco con sal</h3>
+                <p>Ingredientes: tortilla y sal</p>
+                <p>Precio: $2</p>
+                <button onclick="agregarCarrito('Taco con sal', 2)">Agregar al carrito</button>
+            </div>
+             
+ 
+            <!-- Agregar más tacos aquí... -->
+        </div>
+    </section>
+
+    <!-- Carrito de Compras -->
+    <section id="pedidos">
+        <h2>Carrito de Compras</h2>
+        <div id="carrito">
+            <ul id="lista-carrito">
+                <!-- Aquí aparecerán los tacos agregados al carrito -->
+            </ul>
+            <p>Total: $<span id="total">0</span></p>
+            <button onclick="realizarPedido()">Realizar Pedido</button>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer>
+        <p>&copy; jesus, pablo y daniel comunicate al 5522847443 y visitanos en nuestras redes sociales @elvistek</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
